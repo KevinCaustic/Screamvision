@@ -277,4 +277,5 @@ Third-party NuGet packages follow their own licenses:
 
 ## 🎗️ Roadmap / 后续方向
 
-请各位提出Please suggest
+目前未载入视频反推提示词的功能，请各位等待或提出建议
+Please suggest
