@@ -47,7 +47,7 @@
 
 | 快捷键 / Hotkey | 模式 / Mode | 识别类型 / Recognition Type |
 |---|---|---|
-| `Alt + Shift + S` | 截图 Screenshot | 📝 **OCR** — 文字提取 | 或者尝试默认`Ctrl + Shift + P`|
+| `Alt + Shift + S`或者尝试默认`Ctrl + Shift + P` | 截图 Screenshot | 📝 **OCR** — 文字提取 |
 | `Ctrl + Shift + P` | 截图 Screenshot | 🖼️ **Image Caption** — 自然语言图像描述 |
 | `Ctrl + Shift + R` | 录制 Recording | 📝 **OCR** — 文字提取 |
 | `Ctrl + Shift + T` | 录制 Recording | 🖼️ **Image Caption** — 自然语言图像描述 |
